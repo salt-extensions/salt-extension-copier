@@ -51,7 +51,7 @@ repos:
 
   # renovate: depName=black
   - repo: https://github.com/psf/black
-    rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc  # 26.10.1
+    rev: d90b523343f036139c25bec90a5f3cc13945b33f  # 26.12.0
     hooks:
       - id: black
         name: Autoformat Python code
@@ -94,7 +94,7 @@ repos:
 
   # renovate: depName=actionlint
   - repo: https://github.com/kjanat/actionlint
-    rev: 08bb2c4f0d039744455b87aef1c647fb8b66d37b  # v1.17.0
+    rev: 220b76cfa568e00ed8b3c476898f849a722b88e2  # v1.17.1
     hooks:
       - id: actionlint-shellcheck
         alias: actionlint
