@@ -71,7 +71,7 @@ repos:
         require_serial: true
         additional_dependencies:
           # renovate:
-          - nox==2026.10.20
+          - nox==2026.12.24
           # Speeds up the session install and, since prek-created hook envs
           # don't include pip, provides the uv install path nox needs there.
           # uv only ships wheels for these platforms; elsewhere, the hooks
@@ -88,7 +88,7 @@ repos:
         require_serial: true
         additional_dependencies:
           # renovate:
-          - nox==2026.10.20
+          - nox==2026.12.24
           # renovate:
           - uv==0.13.5 ; sys_platform == 'linux' or sys_platform == 'darwin' or sys_platform == 'win32'
 
