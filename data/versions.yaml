@@ -53,7 +53,7 @@ actions/cache: '55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0'
 actions/checkout: '3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1'
 
 # renovate: datasource=git-tags depName=create-github-app-token packageName=https://github.com/actions/create-github-app-token depType=action
-actions/create-github-app-token: '64ab729a6294000f5aa4a4bc0b73d1f32bc45510  # v3.3.0'
+actions/create-github-app-token: 'acaece7d8da19e4b5d04e168913c70a76932682e  # v3.5.0'
 
 # renovate: datasource=git-tags depName=deploy-pages packageName=https://github.com/actions/deploy-pages depType=action
 actions/deploy-pages: '368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1'
@@ -68,10 +68,10 @@ actions/setup-python: '6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0'
 actions/upload-artifact: 'cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2'
 
 # renovate: datasource=git-tags depName=upload-pages-artifact packageName=https://github.com/actions/upload-pages-artifact depType=action
-actions/upload-pages-artifact: 'fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0'
+actions/upload-pages-artifact: '184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1'
 
 # renovate: datasource=git-tags depName=codecov/codecov-action packageName=https://github.com/codecov/codecov-action depType=action
-codecov/codecov-action: '303a32d7a59b442fa8d48b6a1cc6825c09c847a5  # v7.1.1'
+codecov/codecov-action: '84b928902c8a96b3233d9019a0c1384c2a593d32  # v7.2.0'
 
 # renovate: datasource=git-tags depName=dorny/paths-filter packageName=https://github.com/dorny/paths-filter depType=action
 dorny/paths-filter: 'ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d  # v4.0.3'
@@ -83,25 +83,25 @@ geekyeggo/delete-artifact: '176a747ab7e287e3ff4787bf8a148716375ca118  # v6.0.0'
 juliangruber/find-pull-request-action: '0d2ca757412e2742b5cd5ce4ff56757c65652605  # v1.12.0'
 
 # renovate: datasource=git-tags depName=peter-evans/create-pull-request packageName=https://github.com/peter-evans/create-pull-request depType=action
-peter-evans/create-pull-request: '5f6978faf089d4d20b00c7766989d076bb2fc7f1  # v8.1.1'
+peter-evans/create-pull-request: 'ed93a59139395e0bda6bede05b747788823fdab4  # v8.1.7'
 
 # renovate: datasource=git-tags depName=vmactions/freebsd-vm packageName=https://github.com/vmactions/freebsd-vm depType=action
-vmactions/freebsd-vm: 'c46abacb49f09938ca4e1702d15d836285d694cc  # v1.5.9'
+vmactions/freebsd-vm: 'c988f98e3e04e1964deb98d515dcecb3ab6bee60  # v1.6.3'
 
 # renovate: datasource=git-tags depName=vmactions/openbsd-vm packageName=https://github.com/vmactions/openbsd-vm depType=action
-vmactions/openbsd-vm: 'f1ca8bc8ecc5b6ef7218e5b914836e067e1546d3  # v1.4.9'
+vmactions/openbsd-vm: 'e134fcc94e49365caeaf8934e490b79381d4b1b4  # v1.5.0'
 
 # renovate: datasource=git-tags depName=vmactions/debian-vm packageName=https://github.com/vmactions/debian-vm depType=action
-vmactions/debian-vm: '626b64f9a6be64bbeaf3850f8bac2532d4e77db4  # v1.0.1'
+vmactions/debian-vm: '982240003702d2797c26eb345abaf7fb5e8b42df  # v1.0.2'
 
 # renovate: datasource=git-tags depName=vmactions/alpine-vm packageName=https://github.com/vmactions/alpine-vm depType=action
-vmactions/alpine-vm: 'bbc5d76bdbe2d3497bdd8c6c7f09c94aa01c785e  # v1.0.2'
+vmactions/alpine-vm: '8d0b945e3cacf24976897c340306f7fb23e6eb75  # v1.0.3'
 
 # renovate: datasource=git-tags depName=vmactions/almalinux-vm packageName=https://github.com/vmactions/almalinux-vm depType=action
-vmactions/almalinux-vm: '926c2897e439c5f5042bf83fb93c0f64aeb2737d  # v1.0.1'
+vmactions/almalinux-vm: 'd20fa0b3962722bf5597b7b97bb8d2a4f8bc1fd1  # v1.0.2'
 
 # renovate: datasource=git-tags depName=vmactions/rockylinux-vm packageName=https://github.com/vmactions/rockylinux-vm depType=action
-vmactions/rockylinux-vm: '6d7fc4bb22b1e201a913e36480c2905b2bb4e171  # v1.0.3'
+vmactions/rockylinux-vm: '7bae144e62459ccec02098a1429819337597f4b3  # v1.0.4'
 
 # renovate: datasource=git-tags depName=pypa/gh-action-pypi-publish packageName=https://github.com/pypa/gh-action-pypi-publish depType=action
 pypa/gh-action-pypi-publish: '7245906fb61fa33a13554f9d5fb856fe61758086  # v1.14.3'
@@ -131,7 +131,7 @@ prek_container: 'ghcr.io/salt-extensions/prek-ci:3.14.9@sha256:278fbae16dd0b40ef
 ###########################################################
 
 # renovate: datasource=pypi depName=codecov-cli depType=actionMisc
-codecov_cli: 'v11.3.1'
+codecov_cli: 'v11.4.0'
 
 # renovate: datasource=pypi depName=coverage depType=dev
 coverage: '7.17.0'
